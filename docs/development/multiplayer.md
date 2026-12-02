@@ -116,6 +116,36 @@ To manage player permissions using the permission layer, use the following comma
   * `/` — Grants full administrator privileges.
   * `/command/spawn` — Grants access specifically to the `/spawn` command.
 
+You can also blacklist permissions for players. For a more deep dive into how the permission layer works, you can go here: [permission layer](./permission_layer.html)
+
+## Permission Groups
+
+To make it easier managing permission, permission groups can be created and 2 already exist in every Cubyz world.
+
+* **Grant permissions to group:** `/group <groupName> add whitelist <path>`
+* **Remove permissions from group:** `/group <groupName> remove whitelist <path>`
+* **Create group:** `/group create <groupName>`
+* **Delete group:** `/group delete <groupName>`
+* **Add player to group:** `/group <groupName> add @<playerIndex>`
+* **Remove player to group:** `/group <groupName> remove @<playerIndex>`
+
+### Default groups:
+
+The 2 already existing groups are: `default` and `moderator`, where every player is added to the `default` group and a hosting player is in the `moderator` group.
+These 2 groups have these default permissions:
+#### Default group:
+* `/command/avatar`
+* `/command/help`
+* `/command/players`
+
+#### Moderator group:
+* `/command/group`
+* `/command/invite`
+* `/command/kick`
+* `/command/perm`
+* `/command/server`
+* `/command/whitelist`
+
 ---
 
 ## Security & Maintenance
